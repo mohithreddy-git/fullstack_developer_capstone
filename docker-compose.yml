@@ -1,0 +1,39 @@
+services:
+  mongo_db:
+    image: mongo:7
+    container_name: bestcars_mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  nodeapp:
+    build: ./server/database
+    container_name: bestcars_nodeapp
+    ports:
+      - "3030:3030"
+    depends_on:
+      - mongo_db
+    environment:
+      MONGODB_URI: mongodb://mongo_db:27017/dealershipsDB
+
+  sentiment_analyzer:
+    build: ./server/djangoapp/microservices
+    container_name: bestcars_sentiment
+    ports:
+      - "5050:5050"
+
+  django_app:
+    build: ./server
+    container_name: bestcars_django
+    ports:
+      - "8000:8000"
+    depends_on:
+      - nodeapp
+      - sentiment_analyzer
+    environment:
+      backend_url: http://nodeapp:3030
+      sentiment_analyzer_url: http://sentiment_analyzer:5050/
+
+volumes:
+  mongo_data:
