@@ -68,9 +68,12 @@ app.get('/fetchReviews', async (req, res) => {
 app.get('/fetchReviews/dealer/:id', async (req, res) => {
   try {
     const dealerId = Number(req.params.id);
-    const documents = useMongo
-      ? await Reviews.find({ dealership: dealerId })
-      : memoryReviews.filter((r) => Number(r.dealership) === dealerId);
+    let documents;
+    if (useMongo) {
+      documents = await Reviews.find({ dealership: dealerId });
+    } else {
+      documents = memoryReviews.filter((r) => Number(r.dealership) === dealerId);
+    }
     res.json(documents);
   } catch (error) {
     res.status(500).json({ error: 'Error fetching documents' });
@@ -89,13 +92,16 @@ app.get('/fetchDealers', async (req, res) => {
 app.get('/fetchDealers/:state', async (req, res) => {
   try {
     const stateParam = req.params.state;
-    const documents = useMongo
-      ? await Dealerships.find({
-          state: new RegExp(`^${stateParam}$`, 'i')
-        })
-      : memoryDealerships.filter(
-          (d) => d.state.toLowerCase() === stateParam.toLowerCase()
-        );
+    let documents;
+    if (useMongo) {
+      documents = await Dealerships.find({
+        state: new RegExp(`^${stateParam}$`, 'i')
+      });
+    } else {
+      documents = memoryDealerships.filter(
+        (d) => d.state.toLowerCase() === stateParam.toLowerCase()
+      );
+    }
     res.json(documents);
   } catch (error) {
     res.status(500).json({ error: 'Error fetching dealerships by state' });
@@ -105,9 +111,12 @@ app.get('/fetchDealers/:state', async (req, res) => {
 app.get('/fetchDealer/:id', async (req, res) => {
   try {
     const dealerId = Number(req.params.id);
-    const documents = useMongo
-      ? await Dealerships.find({ id: dealerId })
-      : memoryDealerships.filter((d) => Number(d.id) === dealerId);
+    let documents;
+    if (useMongo) {
+      documents = await Dealerships.find({ id: dealerId });
+    } else {
+      documents = memoryDealerships.filter((d) => Number(d.id) === dealerId);
+    }
     res.json(documents);
   } catch (error) {
     res.status(500).json({ error: 'Error fetching dealership by id' });
@@ -116,10 +125,10 @@ app.get('/fetchDealer/:id', async (req, res) => {
 
 app.post('/insert_review', express.raw({ type: '*/*' }), async (req, res) => {
   try {
-    const data =
-      typeof req.body === 'object' && !Buffer.isBuffer(req.body)
-        ? req.body
-        : JSON.parse(req.body);
+    let data = req.body;
+    if (typeof req.body !== 'object' || Buffer.isBuffer(req.body)) {
+      data = JSON.parse(req.body);
+    }
 
     if (useMongo) {
       const documents = await Reviews.find().sort({ id: -1 });
