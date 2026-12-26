@@ -1,0 +1,81 @@
+{
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Berkly Shepley",
+      "dealership": 1,
+      "review": "Total grid-enabled service-desk! Friendly staff and super smooth delivery process.",
+      "purchase": true,
+      "purchase_date": "07/11/2023",
+      "car_make": "Audi",
+      "car_model": "A6",
+      "car_year": 2023
+    },
+    {
+      "id": 2,
+      "name": "Gwenora Zettoi",
+      "dealership": 1,
+      "review": "Wait time for paperwork was longer than promised, but the car runs great.",
+      "purchase": true,
+      "purchase_date": "09/17/2024",
+      "car_make": "Pontiac",
+      "car_model": "Firebird",
+      "car_year": 2022
+    },
+    {
+      "id": 3,
+      "name": "Lion Reames",
+      "dealership": 2,
+      "review": "Outstanding transparency on pricing and no hidden fees. Highly recommend Temp Car Dealership.",
+      "purchase": true,
+      "purchase_date": "01/20/2024",
+      "car_make": "Nissan",
+      "car_model": "Pathfinder",
+      "car_year": 2023
+    },
+    {
+      "id": 4,
+      "name": "Iorgos Colley",
+      "dealership": 6,
+      "review": "Fantastic services at Prairie Auto! They helped me find the exact SUV I wanted.",
+      "purchase": true,
+      "purchase_date": "05/14/2024",
+      "car_make": "Toyota",
+      "car_model": "Kluger",
+      "car_year": 2023
+    },
+    {
+      "id": 5,
+      "name": "Elena Rostova",
+      "dealership": 6,
+      "review": "Good inventory and fair trade-in valuation. Smooth financing experience.",
+      "purchase": true,
+      "purchase_date": "08/03/2024",
+      "car_make": "Mercedes",
+      "car_model": "A-Class",
+      "car_year": 2023
+    },
+    {
+      "id": 6,
+      "name": "Marcus Vance",
+      "dealership": 7,
+      "review": "Standard experience, showroom was clean and staff answered my questions promptly.",
+      "purchase": false,
+      "purchase_date": "10/12/2024",
+      "car_make": "Audi",
+      "car_model": "Q5",
+      "car_year": 2024
+    },
+    {
+      "id": 7,
+      "name": "Priya Patel",
+      "dealership": 10,
+      "review": "Amazing showroom and quick test drive setup. Best buying experience I have had.",
+      "purchase": true,
+      "purchase_date": "11/02/2024",
+      "car_make": "Kia",
+      "car_model": "Sorrento",
+      "car_year": 2024
+    }
+  ]
+}

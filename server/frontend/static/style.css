@@ -1,0 +1,243 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f4f7f9;
+  color: #1f2933;
+}
+
+.navbar {
+  background-color: darkturquoise !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar .nav-link {
+  color: #0b2228 !important;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #000000 !important;
+  font-weight: 700;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.card {
+  border: rgb(103, 102, 105) solid 1.5px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  margin-left: 2%;
+  margin-right: 2%;
+  margin-top: 1.5%;
+  margin-bottom: 2%;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  padding: 16px;
+  gap: 16px;
+}
+
+.banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 28px 20px 12px 20px;
+}
+
+.banner h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0d3b46;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  max-width: 780px;
+  color: #486581;
+  font-size: 1.05rem;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  background-color: rgb(97, 64, 128);
+  color: white;
+  text-align: center;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+
+.details {
+  font-size: 15px;
+  color: rgb(35, 56, 72);
+  padding: 12px 20px 20px 20px;
+}
+
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  padding: 24px;
+}
+
+.contact-image {
+  flex: 1 1 320px;
+  text-align: center;
+}
+
+.contact-info {
+  flex: 1 1 320px;
+  border-left: 3px solid darkturquoise;
+  padding-left: 24px;
+}
+
+.contact-info h4 {
+  color: #0d3b46;
+  font-weight: 700;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+.contact-info p {
+  color: #334e68;
+  margin-bottom: 10px;
+}
+
+.homepage_links {
+  color: rgb(97, 64, 128);
+  padding: 12px 20px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.loginlink {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-primary-custom {
+  background-color: aqua;
+  color: #0b2228;
+  border: none;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary-custom:hover {
+  background-color: #00ced1;
+  color: #000000;
+}
+
+.form_panel {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  margin: 40px auto;
+  max-width: 500px;
+  background-color: #0d3b46;
+  color: #ffffff;
+}
+
+.navitems {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex: 1;
+}
+
+.nav_item {
+  margin-left: 16px;
+  font-size: 17px;
+  color: #0b2228;
+  text-decoration: none;
+}
+
+.username {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0b2228;
+  margin-right: 12px;
+}
+
+.table {
+  width: 94%;
+  margin: 20px auto;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.review_panel {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #0d3b46;
+  border-radius: 12px;
+  padding: 16px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  min-width: 240px;
+  max-width: 320px;
+  flex: 1 1 260px;
+}
+
+.emotion_icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 8px;
+}
+
+.review {
+  font-size: 16px;
+  color: #1f2933;
+  margin: 10px 0;
+}
+
+.reviewer {
+  font-size: 14px;
+  color: #52606d;
+  font-style: italic;
+  margin-top: auto;
+  border-top: 1px solid #d9e2ec;
+  padding-top: 8px;
+}
+
+.reviews_panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 20px 3%;
+}

@@ -1,0 +1,30 @@
+/* Minimal Bootstrap 5 utility fallback bundled locally so pages render cleanly offline */
+*, *::before, *::after { box-sizing: border-box; }
+.container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 15px; }
+.container-fluid { width: 100%; padding: 0 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.navbar { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 0.75rem 1.25rem; }
+.navbar-expand-lg .navbar-collapse { display: flex !important; flex-basis: auto; flex-grow: 1; align-items: center; }
+.navbar-nav { display: flex; flex-direction: row; list-style: none; padding-left: 0; margin-bottom: 0; margin-top: 0; gap: 1rem; }
+.me-auto { margin-right: auto !important; }
+.mb-2 { margin-bottom: 0.5rem !important; }
+.mb-lg-0 { margin-bottom: 0 !important; }
+.nav-link { display: block; padding: 0.4rem 0.75rem; text-decoration: none; }
+.navbar-text { display: inline-flex; align-items: center; gap: 0.5rem; }
+.d-flex { display: flex !important; }
+.flex-row { flex-direction: row !important; }
+.align-items-center { align-items: center !important; }
+.justify-content-center { justify-content: center !important; }
+.justify-content-between { justify-content: space-between !important; }
+.text-center { text-align: center !important; }
+.btn { display: inline-block; font-weight: 600; text-align: center; vertical-align: middle; cursor: pointer; padding: 0.5rem 1rem; font-size: 1rem; border-radius: 0.375rem; border: 1px solid transparent; text-decoration: none; }
+.btn-primary { color: #fff; background-color: #0d6efd; border-color: #0d6efd; }
+.btn-primary:hover { background-color: #0b5ed7; }
+.btn-info { color: #000; background-color: #0dcaf0; border-color: #0dcaf0; }
+.table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; color: #212529; }
+.table th, .table td { padding: 0.75rem 1rem; vertical-align: middle; border-bottom: 1px solid #dee2e6; text-align: left; }
+.table thead th { background-color: #0d3b46; color: #ffffff; font-weight: 600; }
+.table tbody tr:hover { background-color: #f1f5f9; }
+.form-control, .form-select { display: block; width: 100%; padding: 0.45rem 0.75rem; font-size: 1rem; color: #212529; background-color: #fff; border: 1px solid #ced4da; border-radius: 0.375rem; }
+.card-body { padding: 1rem 1.25rem; flex: 1 1 auto; }
+.card-text { margin: 0.35rem 0; color: #334e68; font-size: 0.95rem; }
+.navbar-toggler { display: none; }

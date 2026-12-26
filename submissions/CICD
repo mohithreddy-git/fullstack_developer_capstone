@@ -1,0 +1,10 @@
+# Local lint verification matching .github/workflows/main.yml
+# Replace with the GitHub Actions run log after pushing to your forked GitHub repository.
+
+Step: Run flake8 critical errors
+0
+
+Step: Run flake8 style & complexity
+0
+
+Exit codes: critical=0, style=0

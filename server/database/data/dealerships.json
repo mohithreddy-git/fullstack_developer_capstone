@@ -1,0 +1,148 @@
+{
+  "dealerships": [
+    {
+      "id": 1,
+      "city": "El Paso",
+      "state": "Texas",
+      "st": "TX",
+      "address": "3 Nova Court",
+      "zip": "88563",
+      "lat": 31.6948,
+      "long": -106.3,
+      "short_name": "Holdlamis",
+      "full_name": "Holdlamis Car Dealership"
+    },
+    {
+      "id": 2,
+      "city": "Minneapolis",
+      "state": "Minnesota",
+      "st": "MN",
+      "address": "6337 Butternut Crossing",
+      "zip": "55402",
+      "lat": 44.9762,
+      "long": -93.2759,
+      "short_name": "Temp",
+      "full_name": "Temp Car Dealership"
+    },
+    {
+      "id": 3,
+      "city": "Birmingham",
+      "state": "Alabama",
+      "st": "AL",
+      "address": "9477 Twin Pines Center",
+      "zip": "35285",
+      "lat": 33.5446,
+      "long": -86.9292,
+      "short_name": "Sub-Ex",
+      "full_name": "Sub-Ex Car Dealership"
+    },
+    {
+      "id": 4,
+      "city": "Dallas",
+      "state": "Texas",
+      "st": "TX",
+      "address": "85800 Hazelcrest Circle",
+      "zip": "75241",
+      "lat": 32.6722,
+      "long": -96.7774,
+      "short_name": "Solarbreeze",
+      "full_name": "Solarbreeze Car Dealership"
+    },
+    {
+      "id": 5,
+      "city": "Baltimore",
+      "state": "Maryland",
+      "st": "MD",
+      "address": "93 Golf Course Pass",
+      "zip": "21203",
+      "lat": 39.2847,
+      "long": -76.6205,
+      "short_name": "Regrant",
+      "full_name": "Regrant Car Dealership"
+    },
+    {
+      "id": 6,
+      "city": "Topeka",
+      "state": "Kansas",
+      "st": "KS",
+      "address": "4801 Wanamaker Road",
+      "zip": "66610",
+      "lat": 39.0473,
+      "long": -95.7625,
+      "short_name": "PrairieAuto",
+      "full_name": "Prairie Auto Car Dealership"
+    },
+    {
+      "id": 7,
+      "city": "Wichita",
+      "state": "Kansas",
+      "st": "KS",
+      "address": "1220 East Kellogg Drive",
+      "zip": "67211",
+      "lat": 37.6789,
+      "long": -97.3235,
+      "short_name": "Sunflower",
+      "full_name": "Sunflower Motors Kansas"
+    },
+    {
+      "id": 8,
+      "city": "Chicago",
+      "state": "Illinois",
+      "st": "IL",
+      "address": "402 Michigan Avenue",
+      "zip": "60611",
+      "lat": 41.8902,
+      "long": -87.6244,
+      "short_name": "WindyCity",
+      "full_name": "Windy City Car Dealership"
+    },
+    {
+      "id": 9,
+      "city": "Seattle",
+      "state": "Washington",
+      "st": "WA",
+      "address": "1512 Pine Street",
+      "zip": "98101",
+      "lat": 47.6114,
+      "long": -122.3331,
+      "short_name": "Emerald",
+      "full_name": "Emerald Auto Group"
+    },
+    {
+      "id": 10,
+      "city": "Los Angeles",
+      "state": "California",
+      "st": "CA",
+      "address": "7420 Sunset Blvd",
+      "zip": "90046",
+      "lat": 34.0981,
+      "long": -118.3519,
+      "short_name": "Pacific",
+      "full_name": "Pacific Coast Dealership"
+    },
+    {
+      "id": 11,
+      "city": "Miami",
+      "state": "Florida",
+      "st": "FL",
+      "address": "2100 Biscayne Blvd",
+      "zip": "33137",
+      "lat": 25.7966,
+      "long": -80.1889,
+      "short_name": "Bayview",
+      "full_name": "Bayview Car Dealership"
+    },
+    {
+      "id": 12,
+      "city": "New York",
+      "state": "New York",
+      "st": "NY",
+      "address": "550 Eleventh Avenue",
+      "zip": "10018",
+      "lat": 40.7611,
+      "long": -73.9985,
+      "short_name": "Metro",
+      "full_name": "Metro Auto Dealership"
+    }
+  ]
+}

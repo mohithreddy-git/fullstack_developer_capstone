@@ -1,0 +1,49 @@
+.modalContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+}
+
+.login_panel {
+  width: 100%;
+  max-width: 440px;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  border: 1px solid #d9e2ec;
+}
+
+.input {
+  margin-bottom: 16px;
+}
+
+.input_field {
+  display: block;
+  font-weight: 600;
+  color: #1f2933;
+  margin-bottom: 6px;
+}
+
+.login_actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.action_button {
+  flex: 1;
+  background-color: darkturquoise;
+  color: #0b2228;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cancel_button {
+  background-color: #e2e8f0;
+  color: #334155;
+}

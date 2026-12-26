@@ -1,0 +1,2 @@
+$ curl -X GET http://127.0.0.1:3030/fetchReviews/dealer/1
+[{"id":1,"name":"Berkly Shepley","dealership":1,"review":"Total grid-enabled service-desk! Friendly staff and super smooth delivery process.","purchase":true,"purchase_date":"07/11/2023","car_make":"Audi","car_model":"A6","car_year":2023},{"id":2,"name":"Gwenora Zettoi","dealership":1,"review":"Wait time for paperwork was longer than promised, but the car runs great.","purchase":true,"purchase_date":"09/17/2024","car_make":"Pontiac","car_model":"Firebird","car_year":2022}]

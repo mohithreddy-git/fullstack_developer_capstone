@@ -1,0 +1,2 @@
+$ curl -X GET http://127.0.0.1:3030/fetchDealers/Kansas
+[{"id":6,"city":"Topeka","state":"Kansas","st":"KS","address":"4801 Wanamaker Road","zip":"66610","lat":39.0473,"long":-95.7625,"short_name":"PrairieAuto","full_name":"Prairie Auto Car Dealership"},{"id":7,"city":"Wichita","state":"Kansas","st":"KS","address":"1220 East Kellogg Drive","zip":"67211","lat":37.6789,"long":-97.3235,"short_name":"Sunflower","full_name":"Sunflower Motors Kansas"}]

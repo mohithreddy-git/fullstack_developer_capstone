@@ -1,0 +1,73 @@
+.register_container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 28px 32px;
+  background-color: #0d3b46;
+  color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+}
+
+.header_row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.register_title {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.close_btn {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.input_group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input_field_box {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  color: #1f2933;
+}
+
+.submit_panel {
+  margin-top: 22px;
+  text-align: center;
+}
+
+.submit {
+  width: 100%;
+  padding: 12px;
+  background-color: darkturquoise;
+  color: #0b2228;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background-color: #00e5e5;
+}
